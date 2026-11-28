@@ -1,10 +1,7 @@
-from src.tools.tools import web_search, scrape_url
+from src.pipeline.pipeline import run_research_pipeline
 
 
-results = web_search.invoke("Latest News on AI")
-print(results)
+topic = "The impact of artificial intelligence on the job market 2026"
+run_research_pipeline(topic)
 
 
-
-#page_text = scrape_url("https://docs.python.org/3/tutorial/introduction.html")
-#print(page_text[:500])
